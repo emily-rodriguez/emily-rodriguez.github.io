@@ -28,6 +28,6 @@
     "webpack": "^4.6.0"
   },
   "devDependencies": {
-    "webpack-cli": "^2.0.15"
+    "webpack-cli": "^7.0.2"
   }
 }
